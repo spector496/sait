@@ -11,13 +11,3 @@ function hide(name)
     if (elem)
         elem.style.display = "none";
 }
-
-function check()
-{
-    var elem = document.getElementById("answer");
-
-    if (elem.value == "")
-        alert("Введите отзыв!");
-    else
-        alert("Спасибо! Отзыв введён.");
-}
