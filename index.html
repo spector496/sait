@@ -1,7 +1,9 @@
-
 <html>
 <head>
     <title>SPA салон Тишина</title>
+
+    <link rel="stylesheet" type="text/css" href="reviews.css">
+    <script type="text/javascript" src="reviews.js"></script>
 </head>
 
 <body bgcolor="#F5F0E6">
@@ -43,44 +45,64 @@
         уделить время себе и своему здоровью.
     </p>
 
-    <h2>Наши услуги</h2>
+    <hr>
 
-    <ul>
-        <li>Не расслабляющий массаж</li>
-        <li>Массаж спины</li>
-        <li>Массаж лица</li>
-        <li>Уход за телом</li>
-        <li>SPA процедуры</li>
-    </ul>
+    <h2>Услуги и стоимость</h2>
 
-    <h2>Наши цены</h2>
+    <input type="button" value="Показать услуги и цены"
+    onclick="show('services');"
+    style="background: #EDE2D0; padding: 10px;">
 
-    <table border="1" cellpadding="10" cellspacing="0">
-        <tr>
-            <th>Название услуги</th>
-            <th>Стоимость</th>
-        </tr>
+    <input type="button" value="Скрыть услуги и цены"
+    onclick="hide('services');"
+    style="background: #EDE2D0; padding: 10px;">
 
-        <tr>
-            <td>Не расслабляющий массаж</td>
-            <td>3600 рублей</td>
-        </tr>
+    <div id="services" class="hidden">
 
-        <tr>
-            <td>Массаж спины</td>
-            <td>2400 рублей</td>
-        </tr>
+        <h2>Наши услуги</h2>
 
-        <tr>
-            <td>Массаж лица</td>
-            <td>2100 рублей</td>
-        </tr>
+        <ul>
+            <li>Не расслабляющий массаж</li>
+            <li>Массаж спины</li>
+            <li>Массаж лица</li>
+            <li>Уход за телом</li>
+            <li>SPA процедуры</li>
+        </ul>
 
-        <tr>
-            <td>Уход за телом</td>
-            <td>1900 рублей</td>
-        </tr>
-    </table>
+        <h2>Наши цены</h2>
+
+        <table border="1" cellpadding="10" cellspacing="0">
+
+            <tr bgcolor="#D9C9B3">
+                <th>Название услуги</th>
+                <th>Стоимость</th>
+            </tr>
+
+            <tr bgcolor="#FFFCF6">
+                <td>Не расслабляющий массаж</td>
+                <td>3600 рублей</td>
+            </tr>
+
+            <tr bgcolor="#EDE2D0">
+                <td>Массаж спины</td>
+                <td>2400 рублей</td>
+            </tr>
+
+            <tr bgcolor="#FFFCF6">
+                <td>Массаж лица</td>
+                <td>2100 рублей</td>
+            </tr>
+
+            <tr bgcolor="#EDE2D0">
+                <td>Уход за телом</td>
+                <td>1900 рублей</td>
+            </tr>
+
+        </table>
+
+    </div>
+
+    <hr>
 
     <h2>Почему выбирают нас?</h2>
 
@@ -96,6 +118,18 @@
 
         <img src="salon.webp" width="700" alt="Интерьер SPA салона Тишина">
     </center>
+
+    <hr>
+
+    <center>
+        <h2>Наши отзывы</h2>
+
+        <p>Узнайте, что говорят о нас посетители нашего салона.</p>
+
+        <a href="reviews.xhtml">Читать отзывы посетителей</a>
+    </center>
+
+    <hr>
 
 </body>
 </html>
